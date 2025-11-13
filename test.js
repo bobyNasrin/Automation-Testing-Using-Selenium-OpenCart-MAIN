@@ -1,3 +1,4 @@
+//Automation testing on OpenCart
 import{By,Key,Builder,Browser}from "selenium-webdriver";
 //random email generator function
 function generateRealisticEmail(firstName, lastName) {
